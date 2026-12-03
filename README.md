@@ -139,3 +139,5 @@ This project provided practical experience with web application security testing
 It strengthened my understanding of how web applications operate and how security weaknesses can be identified, documented, and addressed.
 
 Note: Sensitive information, patient records, authentication cookies, recovered passwords, and private target details have been excluded from this public project documentation.
+
+Here’s the link to my report:  https://drive.google.com/file/d/1gVywZrQZ4SEhPXRLfrtuZ9sJxgUfg3mN/view?usp=drivesdk
